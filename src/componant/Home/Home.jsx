@@ -531,8 +531,10 @@ export default function Home() {
                     </div>
                 </div>
 
+                {/* السطر السفلي مع اسم الشركة الجديد */}
                 <div className="border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-gray-500">
-                    <p>© 2024 Dentist . All rights reserved .</p>
+                    <p>© 2024 Smart Company. All rights reserved.</p>
+
                     <div className="flex gap-6">
                         <a href="#" className="hover:text-white transition-all">Privacy Policy</a>
                         <div className="w-px h-4 bg-gray-700 hidden md:block"></div>
